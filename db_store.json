@@ -1,0 +1,426 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "alex_b",
+      "passwordHash": "alex123",
+      "name": "Alex Bertrand",
+      "profile_pic": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "bio": "Photographe freelance & passionné de voyage. Basé à Paris. 📷✨",
+      "followers": [
+        "2",
+        "3"
+      ],
+      "following": [
+        "2"
+      ],
+      "is_online": false,
+      "last_seen": "2026-06-13T19:43:26.529Z",
+      "email": "alex_b@wing.app",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    },
+    {
+      "id": "2",
+      "username": "lisa_m",
+      "passwordHash": "lisa123",
+      "name": "Lisa Moreau",
+      "profile_pic": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
+      "bio": "Créatrice de contenu digital | Exploratrice culinaire 🍕✈️",
+      "followers": [
+        "1"
+      ],
+      "following": [
+        "1",
+        "3"
+      ],
+      "is_online": false,
+      "last_seen": "2026-06-13T19:13:26.530Z",
+      "email": "lisa_m@wing.app",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    },
+    {
+      "id": "3",
+      "username": "julien_dubois",
+      "passwordHash": "julien123",
+      "name": "Julien Dubois",
+      "profile_pic": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+      "bio": "Développeur web le jour, surfeur la nuit. 💻🏄‍♂️",
+      "followers": [
+        "2"
+      ],
+      "following": [
+        "1",
+        "2"
+      ],
+      "is_online": false,
+      "last_seen": "2026-06-13T18:13:26.530Z",
+      "email": "julien_dubois@wing.app",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    },
+    {
+      "id": "4",
+      "username": "sophie_r",
+      "passwordHash": "sophie123",
+      "name": "Sophie Richard",
+      "profile_pic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "bio": "Architecte d'intérieur & amoureuse des plantes locales. 🌱🏡",
+      "followers": [],
+      "following": [
+        "1"
+      ],
+      "is_online": false,
+      "last_seen": "2026-06-13T15:56:46.530Z",
+      "email": "sophie_r@wing.app",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    },
+    {
+      "id": "2n5uduf70",
+      "username": "rova",
+      "passwordHash": "3c56f3c98fabac853a15cc3a73a1919c3e23de0a69ea2d71d5fcac72da04d5cf",
+      "name": "ramangason",
+      "profile_pic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "bio": "Nouvel utilisateur sur Wing! 👋",
+      "followers": [],
+      "following": [],
+      "is_online": false,
+      "last_seen": "2026-06-14T06:24:50.411Z",
+      "email": "ramangasonrovafandresena@gmail.com",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    },
+    {
+      "id": "ng3olhb4g",
+      "username": "polin",
+      "passwordHash": "38072d30f20bdc878c55703e1b5031ea0e684923b2b092c1772d8099af9cdc9d",
+      "name": "fandresena",
+      "profile_pic": "https://images.unsplash.com/photo-1534528761910?w=150&auto=format&fit=crop&q=80",
+      "bio": "Nouvel utilisateur sur Wing! 👋",
+      "followers": [],
+      "following": [],
+      "is_online": true,
+      "last_seen": "2026-06-14T07:23:15.090Z",
+      "email": "zefyiuezhfiez@gmail.com",
+      "is_email_verified": true,
+      "bookmarks": [],
+      "refresh_tokens": []
+    }
+  ],
+  "posts": [
+    {
+      "id": "p_jy1yf44ja",
+      "userId": "ng3olhb4g",
+      "username": "polin",
+      "name": "fandresena",
+      "profile_pic": "https://images.unsplash.com/photo-1534528761910?w=150&auto=format&fit=crop&q=80",
+      "caption": "sdljfsldjfsdjvsoidj",
+      "likes": [
+        "ng3olhb4g"
+      ],
+      "comments": [],
+      "created_at": "2026-06-14T06:58:24.455Z"
+    },
+    {
+      "id": "p_tpr39le0r",
+      "userId": "2n5uduf70",
+      "username": "rova",
+      "name": "ramangason",
+      "profile_pic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "caption": "salut",
+      "likes": [],
+      "comments": [],
+      "created_at": "2026-06-14T06:10:09.061Z"
+    },
+    {
+      "id": "p_4ned7uvon",
+      "userId": "2n5uduf70",
+      "username": "rova",
+      "name": "ramangason",
+      "profile_pic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "caption": "qsmjfqjfqmejfiqejfliqef",
+      "likes": [],
+      "comments": [],
+      "created_at": "2026-06-14T06:03:04.023Z"
+    },
+    {
+      "id": "p_nu61cz3hg",
+      "userId": "2n5uduf70",
+      "username": "rova",
+      "name": "ramangason",
+      "profile_pic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "caption": "qsdfg",
+      "likes": [
+        "2n5uduf70"
+      ],
+      "comments": [],
+      "created_at": "2026-06-13T22:49:28.199Z",
+      "shares": []
+    },
+    {
+      "id": "p1",
+      "userId": "1",
+      "username": "alex_b",
+      "name": "Alex Bertrand",
+      "profile_pic": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "caption": "Coucher de soleil magique sur les toits de Paris ce soir... 😍 #paris #sunset #photography",
+      "pic": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&auto=format&fit=crop&q=80",
+      "likes": [
+        "2",
+        "3",
+        "2n5uduf70"
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "userId": "2",
+          "username": "lisa_m",
+          "name": "Lisa Moreau",
+          "profile_pic": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
+          "comment": "Incroyable cette lumière ! ✨",
+          "created_at": "2026-06-12T20:30:00Z"
+        },
+        {
+          "id": "c2",
+          "userId": "3",
+          "username": "julien_dubois",
+          "name": "Julien Dubois",
+          "profile_pic": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+          "comment": "Superbe prise Alex !",
+          "created_at": "2026-06-12T21:15:00Z"
+        }
+      ],
+      "created_at": "2026-06-12T19:45:00Z",
+      "shares": [
+        "2n5uduf70"
+      ]
+    },
+    {
+      "id": "p2",
+      "userId": "2",
+      "username": "lisa_m",
+      "name": "Lisa Moreau",
+      "profile_pic": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
+      "caption": "Le meilleur brunch de la semaine ! Qui veut m'accompagner la prochaine fois ? 🥑🥞🍳",
+      "pic": "https://images.unsplash.com/photo-1496412705862-e0088f16f791?w=800&auto=format&fit=crop&q=80",
+      "likes": [
+        "1"
+      ],
+      "comments": [
+        {
+          "id": "c3",
+          "userId": "1",
+          "username": "alex_b",
+          "name": "Alex Bertrand",
+          "profile_pic": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+          "comment": "Je suis partant sans hésiter ! 🤤",
+          "created_at": "2026-06-11T11:00:00Z"
+        }
+      ],
+      "created_at": "2026-06-11T10:30:00Z",
+      "shares": []
+    },
+    {
+      "id": "p3",
+      "userId": "3",
+      "username": "julien_dubois",
+      "name": "Julien Dubois",
+      "profile_pic": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+      "caption": "Session matinale parfaite. Les vagues étaient parfaites aujourd'hui ! 🌊🏄‍♂️",
+      "pic": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=800&auto=format&fit=crop&q=80",
+      "likes": [
+        "1",
+        "2"
+      ],
+      "comments": [],
+      "created_at": "2026-06-10T08:00:00Z",
+      "shares": []
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r1",
+      "is_group": false,
+      "participants": [
+        "1",
+        "2"
+      ],
+      "messages": [
+        {
+          "id": "m1",
+          "senderId": "1",
+          "content": "Salut Lisa ! Tu as pu voir les photos du shooting ?",
+          "created_at": "2026-06-12T15:00:00Z",
+          "is_seen": true,
+          "seen_at": "2026-06-12T15:01:00Z"
+        },
+        {
+          "id": "m2",
+          "senderId": "2",
+          "content": "Oui ! Elles sont magnifiques ! J'adore tout particulièrement celle avec la lumière rasante.",
+          "created_at": "2026-06-12T15:05:00Z",
+          "is_seen": true,
+          "seen_at": "2026-06-12T15:06:00Z"
+        },
+        {
+          "id": "m3",
+          "senderId": "1",
+          "content": "Super, je t'envoie le reste de la sélection ce soir !",
+          "created_at": "2026-06-12T15:10:00Z",
+          "is_seen": false
+        }
+      ],
+      "created_at": "2026-06-12T14:55:00Z"
+    },
+    {
+      "id": "r2",
+      "is_group": false,
+      "participants": [
+        "1",
+        "3"
+      ],
+      "messages": [
+        {
+          "id": "m4",
+          "senderId": "3",
+          "content": "Hey Alex, tu es dispo pour surfer ce weekend ?",
+          "created_at": "2026-06-11T18:30:00Z",
+          "is_seen": true,
+          "seen_at": "2026-06-11T18:32:00Z"
+        },
+        {
+          "id": "m5",
+          "senderId": "1",
+          "content": "Carrément ! Dimanche matin me va super bien.",
+          "created_at": "2026-06-11T18:45:00Z",
+          "is_seen": false
+        }
+      ],
+      "created_at": "2026-06-11T18:15:00Z"
+    },
+    {
+      "id": "room_vqnxyjpqz",
+      "is_group": false,
+      "participants": [
+        "2n5uduf70",
+        "2"
+      ],
+      "messages": [
+        {
+          "id": "m_d1hbq472j",
+          "senderId": "2n5uduf70",
+          "content": "salut",
+          "created_at": "2026-06-13T22:48:24.256Z",
+          "is_seen": false
+        },
+        {
+          "id": "m_4oykjfh9d",
+          "senderId": "2n5uduf70",
+          "content": "tqui ?",
+          "created_at": "2026-06-13T22:58:15.329Z",
+          "is_seen": false
+        }
+      ],
+      "created_at": "2026-06-13T22:48:17.816Z"
+    },
+    {
+      "id": "room_nb8d864d0",
+      "is_group": false,
+      "participants": [
+        "2n5uduf70",
+        "1"
+      ],
+      "messages": [
+        {
+          "id": "m_mz53xyy8j",
+          "senderId": "2n5uduf70",
+          "content": "tu est",
+          "created_at": "2026-06-13T23:16:47.001Z",
+          "is_seen": false
+        }
+      ],
+      "created_at": "2026-06-13T23:16:34.651Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "nt_7tnwtp37x",
+      "userId": "2",
+      "type": "NEW_MESSAGE",
+      "fromUserId": "2n5uduf70",
+      "fromUsername": "rova",
+      "fromName": "ramangason",
+      "fromProfilePic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "messageId": "m_d1hbq472j",
+      "messageContent": "salut",
+      "is_read": false,
+      "created_at": "2026-06-13T22:48:24.257Z"
+    },
+    {
+      "id": "nt_d1vh2lju1",
+      "userId": "1",
+      "type": "LIKE_POST",
+      "fromUserId": "2n5uduf70",
+      "fromUsername": "rova",
+      "fromName": "ramangason",
+      "fromProfilePic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "postId": "p1",
+      "postCaption": "Coucher de soleil magique sur les toits de Paris ce soir... 😍 #paris #sunset #photography",
+      "is_read": false,
+      "created_at": "2026-06-13T22:48:57.769Z"
+    },
+    {
+      "id": "nt_ezgz4yh31",
+      "userId": "2",
+      "type": "NEW_MESSAGE",
+      "fromUserId": "2n5uduf70",
+      "fromUsername": "rova",
+      "fromName": "ramangason",
+      "fromProfilePic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "messageId": "m_4oykjfh9d",
+      "messageContent": "tqui ?",
+      "is_read": false,
+      "created_at": "2026-06-13T22:58:15.329Z"
+    },
+    {
+      "id": "nt_i7srazt2h",
+      "userId": "1",
+      "type": "NEW_MESSAGE",
+      "fromUserId": "2n5uduf70",
+      "fromUsername": "rova",
+      "fromName": "ramangason",
+      "fromProfilePic": "https://images.unsplash.com/photo-1534528796972?w=150&auto=format&fit=crop&q=80",
+      "messageId": "m_mz53xyy8j",
+      "messageContent": "tu est",
+      "is_read": false,
+      "created_at": "2026-06-13T23:16:47.001Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "st1",
+      "userId": "2",
+      "username": "lisa_m",
+      "profile_pic": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
+      "media_url": "https://images.unsplash.com/photo-1496412705862-e0088f16f791?w=800&auto=format&fit=crop&q=80",
+      "created_at": "2026-06-13T20:43:26.530Z",
+      "expires_at": "2026-06-14T20:43:26.530Z"
+    },
+    {
+      "id": "st2",
+      "userId": "3",
+      "username": "julien_dubois",
+      "profile_pic": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+      "media_url": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=800&auto=format&fit=crop&q=80",
+      "created_at": "2026-06-13T20:43:26.530Z",
+      "expires_at": "2026-06-14T20:43:26.530Z"
+    }
+  ]
+}
